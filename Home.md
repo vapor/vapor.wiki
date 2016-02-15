@@ -10,17 +10,17 @@ A Laravel/Lumen Inspired Web Framework for Swift that works on iOS, OS X, and Ub
 
 ## Navigation
 
-- Roadmap
+- [Roadmap](Roadmap)
 - Guide
 	- [Getting Started](Setup)
-	- Server
-	- Routing
-	- Views
-	- Response
-	- Request
-	- Folder Structure
-	- Controller
-	- Session
-	- Database
-	- Middleware
-	- Security
+	- [Server](Server)
+	- [Routing](Routing)
+	- [Views](View)
+	- [Response](Response)
+	- [Request](Request)
+	- [Folder Structure](Folders)
+	- [Controllers](Controller)
+	- [Session](Session)
+	- [Database](Database)
+	- [Middleware](Middleware)
+	- [Security](Security)
