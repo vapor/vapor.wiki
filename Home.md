@@ -12,6 +12,10 @@ A Laravel/Lumen Inspired Web Framework for Swift that works on iOS, OS X, and Ub
 
 Check out the [Roadmap](Roadmap) to see where Vapor is headed.
 
+## Contributing
+
+Pull Requests are encouraged and will be reviewed and merged as quickly as possible. Follow GitHub's [Swift Style Guide](https://github.com/github/swift-style-guide) when writing code for Vapor.
+
 ## Guide 
 
 After [Getting Started](Setup) with Vapor, check out all of the great features it offers:
