@@ -8,19 +8,22 @@ A Laravel/Lumen Inspired Web Framework for Swift that works on iOS, OS X, and Ub
 - [x] Beautiful syntax
 - [x] Type safe
 
-## Navigation
+## Roadmap
 
-- [Roadmap](Roadmap)
-- Guide
-	- [Getting Started](Setup)
-	- [Server](Server)
-	- [Routing](Routing)
-	- [Views](View)
-	- [Response](Response)
-	- [Request](Request)
-	- [Folder Structure](Folders)
-	- [Controllers](Controller)
-	- [Session](Session)
-	- [Database](Database)
-	- [Middleware](Middleware)
-	- [Security](Security)
+Check out the [Roadmap](Roadmap) to see where Vapor is headed.
+
+## Guide 
+
+After [Getting Started](Setup) with Vapor, check out all of the great features it offers:
+
+- [Server](Server)
+- [Routing](Routing)
+- [Views](View)
+- [Response](Response)
+- [Request](Request)
+- [Folder Structure](Folders)
+- [Controllers](Controller)
+- [Session](Session)
+- [Database](Database)
+- [Middleware](Middleware)
+- [Security](Security)
