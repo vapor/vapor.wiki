@@ -17,5 +17,5 @@ class MyMiddleware: Middleware {
     }
 }
 
-server.middleware.append(MyMiddleware())
+server.middleware.append(MyMiddleware
 ```

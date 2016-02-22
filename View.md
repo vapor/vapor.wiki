@@ -3,7 +3,7 @@
 You can also respond with HTML pages.
 
 ```swift
-Route.get("/") { request in
+app.get("/") { request in
 	return View(path: "index.html")
 }
 ```
@@ -19,7 +19,7 @@ Or [Stencil](https://github.com/kylef/Stencil) templates.
 ```
 
 ```swift
-Route.get("/") { request in
+app.get("/") { request in
 	return View(path: "index.stencil", context: ["message": "Hello"])
 }
 ```

@@ -4,7 +4,9 @@ Routing in Vapor is simple and very similar to Laravel.
 
 `main.swift`
 ```swift
-Route.get("welcome") { request in
+let app = Application()
+
+app.get("welcome") { request in
 	return "Hello"
 }
 
@@ -18,7 +20,7 @@ Here we will respond to all requests to `http://example.com/welcome` with the st
 Responding with JSON is easy.
 
 ```swift
-Route.get("version") { request in
+app.get("version") { request in
 	return ["version": "1.0"]
 }
 ```

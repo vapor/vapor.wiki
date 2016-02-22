@@ -27,6 +27,8 @@ After [Getting Started](Setup) with Vapor, check out all of the great features i
 - [Database](Database)
 - [Middleware](Middleware)
 - [Security](Security)
+- [Providers](Provider)
+- [Drivers](Driver)
 
 ## Contributing
 
