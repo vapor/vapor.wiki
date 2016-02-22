@@ -20,6 +20,7 @@ Pull Requests are encouraged and will be reviewed and merged as quickly as possi
 
 After [Getting Started](Setup) with Vapor, check out all of the great features it offers:
 
+- [Installation](Setup)
 - [Server](Server)
 - [Routing](Routing)
 - [Views](View)
@@ -40,11 +41,11 @@ Vapor comes with an included Xcode project that can be used for development. Sev
 
 This file is the most vital for development. Without a `main.swift` file, `swift build` will compile the source files as a library instead of an executable. For development, you should add a `main.swift` file to your project that contains all of the routes, middleware, etc that you may need.
 
-- `Resources/*`
+`Resources/*`
 
 Files included in the `Resources` directory can be used by the `View` class to render templates. 
 
-- `Public/*`
+`Public/*`
 
 Files and folders included in the `Public` directory are available at the root domain Vapor is running at.
 
