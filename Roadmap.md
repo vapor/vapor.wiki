@@ -12,6 +12,7 @@ These are the features to work on if you want to contribute to Vapor.
 - JSON Requests
 - Full JSON Responses
 - CLI Scaffolding
+- Pass [Web Frameworks Benchmark](https://www.techempower.com/benchmarks/#section=code&hw=peak&test=fortune)
 
 ## Future
 

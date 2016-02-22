@@ -4,7 +4,7 @@ This is a complete guide to getting Vapor to compile and run. It is specifically
 
 ## Create Server
 
-Create your Linux server. This guide was created using a Micro `Ubuntu 14.04 LTS` Droplet on DigitalOcean in the NYC 3 region.
+Create your Linux server. This guide was created using a Micro Ubuntu 14.04 LTS Droplet on DigitalOcean in the NYC 3 region.
 
 ### Setup SSH
 
@@ -19,7 +19,8 @@ Swift 2.2 or later will need to be installed on the server to compile and run Va
 Head over to the [Swift Download](https://swift.org/download/) page and download the Latest Development Snapshot for your Ubuntu version. Copy the link and download the `.tar.gz` to your server with the following command.
 
 ```shell
-wget https://swift.org/builds/development/ubuntu1404/swift-DEVELOPMENT-SNAPSHOT-<VERSION>/swift-DEVELOPMENT-SNAPSHOT-<VERSION>.tar.gz
+cd ~
+wget https://swift.org/builds/development/ubuntu1404/swift-DEVELOPMENT-SNAPSHOT-<VERSION>/swift-DEVELOPMENT-SNAPSHOT-<VERSION>-ubuntu-1404.tar.gz
 ```
 
 ### Swift
@@ -28,7 +29,7 @@ Unzip the downloaded file by running the following command.
 
 ```shell
 tar zxvf swift-DEVELOPMENT-SNAPSHOT-<VERSION>.tar.gz
-mv swift-DEVELOPMENT-SNAPSHOT-<VERSION>.tar.gz swift
+mv swift-DEVELOPMENT-SNAPSHOT-<VERSION>-ubuntu-1404.tar.gz swift
 ```
 
 ### Path
@@ -84,16 +85,14 @@ swift build --configuration release
 
 To automatically start your web app when the server boots, add the following file to your init directory.
 
-```shell
-vim /etc/init/vapor-example.conf 
-```
+`/etc/init/vapor-example.conf `
 
 ```conf
 description "Vapor Example"
 
 start on startup
 
-exec /home/tanner/vapor-example/.build/release/VaporApp --port=80 --workDir=/home/tanner/vapor-example
+exec /home/<USERNAME>/vapor-example/.build/release/VaporApp --port=80 --workDir=/home/<USERNAME>/vapor-example
 ```
 
 Now you can run the following command to boot your server in the background
