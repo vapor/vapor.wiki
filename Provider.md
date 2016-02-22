@@ -1,6 +1,6 @@
 # Providers
 
-Providers are a very simple but powerful concept throughout Vapor.
+Providers are a simple but powerful concept in Vapor that allow you to easily add functionality to your `Application`.
 
 ## Adding a Provider
 

@@ -35,7 +35,7 @@ You could create a package called `VaporFooServer` that does something like the 
 import Foo
 import Vapor
 
-public extension FastServer: Vapor.ServerDriver {	
+public extension Foo.FastServer: Vapor.ServerDriver {	
     var delegate: ServerDriverDelegate?
 
 	func boot(port port: Int) throws {
