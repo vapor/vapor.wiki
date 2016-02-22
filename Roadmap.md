@@ -7,11 +7,11 @@ Please contribute any ideas you have about features that should be included in t
 These are the features to work on if you want to contribute to Vapor.
 
 - SSL (using OpenSSL)
-- Logging
 - File Uploads
 - JSON Requests
-- Full JSON Responses
+- JSON Responses
 - CLI Scaffolding
+- Cryptography (possibly [CryptoSwift](https://github.com/krzyzanowskim/CryptoSwift))
 - Pass [Web Frameworks Benchmark](https://www.techempower.com/benchmarks/#section=code&hw=peak&test=fortune)
 
 ## Future
