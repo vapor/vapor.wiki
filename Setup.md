@@ -1,11 +1,111 @@
-# Getting Started
+# Installation
 
-Clone the [Example](https://github.com/tannernelson/vapor-example) project to start making your application or check out the [live demo](http://vapor.tanner.xyz:8080) running on Ubuntu. This repository is for the framework module. 
+This is a complete guide to getting Vapor to compile and run. It is specifically for Ubuntu 14.04 on DigitalOcean, though it should be helpful for any Linux server.
 
-You must have Swift 2.2 or later installed. You can learn more about Swift 2.2 at [Swift.org](http://swift.org)
+## Create Server
 
-Want to make a pull request? You can learn how from this *free* series [How to Contribute to an Open Source Project on GitHub](https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github)
+Create your Linux server. This guide was created using a Micro `Ubuntu 14.04 LTS` Droplet on DigitalOcean in the NYC 3 region.
 
-## Work in Progress
+### Setup SSH
 
-This is a work in progress, so don't rely on this for anything important. And pull requests are welcome!
+Make sure you can SSH into your server as a non-root user with sudo privelege. For help setting this up, check out DigitalOcean's [Initial Server Setup with Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04) guide.
+
+## Install Swift
+
+Swift 2.2 or later will need to be installed on the server to compile and run Vapor.
+
+### Download
+
+Head over to the [Swift Download](https://swift.org/download/) page and download the Latest Development Snapshot for your Ubuntu version. Copy the link and download the `.tar.gz` to your server with the following command.
+
+```shell
+wget https://swift.org/builds/development/ubuntu1404/swift-DEVELOPMENT-SNAPSHOT-<VERSION>/swift-DEVELOPMENT-SNAPSHOT-<VERSION>.tar.gz
+```
+
+### Swift
+
+Unzip the downloaded file by running the following command.
+
+```shell
+tar zxvf swift-DEVELOPMENT-SNAPSHOT-<VERSION>.tar.gz
+mv swift-DEVELOPMENT-SNAPSHOT-<VERSION>.tar.gz swift
+```
+
+### Path
+
+Add the `swift` executable to your `PATH`
+
+```shell
+vim ~/.bashrc
+export PATH=/home/<USERNAME>/swift/usr/bin/:"{$PATH}"
+```
+
+### Dependencies
+
+Install Swift's dependencies.
+
+```shell
+sudo apt-get update
+sudo apt-get install clang libicu-dev
+```
+
+### Verify
+
+```shell
+swift --version
+```
+
+Should output something like:
+
+```shell
+Swift version 3.0-dev (LLVM a7663bb722, Clang 4ca3c7fa28, Swift 1c2f40e246)
+Target: x86_64-unknown-linux-gnu
+```
+
+## Clone Example
+
+Clone your fork of the Vapor Example.
+
+```shell
+sudo apt-get install git
+git clone git@github.com:qutheory/vapor-example.git
+```
+
+### Compile
+
+Compile the application into an executable.
+
+```shell
+cd vapor-example
+swift build --configuration release
+```
+
+## Automatic Startup
+
+To automatically start your web app when the server boots, add the following file to your init directory.
+
+```shell
+vim /etc/init/vapor-example.conf 
+```
+
+```conf
+description "Vapor Example"
+
+start on startup
+
+exec /home/tanner/vapor-example/.build/release/VaporApp --port=80 --workDir=/home/tanner/vapor-example
+```
+
+Now you can run the following command to boot your server in the background
+
+```shell
+sudo start vapor-example
+```
+
+### Ports
+
+Checkout `ufw` for help opening ports for your Vapor app to connect to.
+
+```shell
+sudo apt-get install ufw
+```
