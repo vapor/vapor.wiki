@@ -1,4 +1,4 @@
-# Server
+# Application
 
 Starting the server takes two lines.
 
@@ -20,13 +20,11 @@ If you are having trouble connecting, make sure your ports are open. Check out `
 
 ## RouterDriver
 
-The `router` property may be set on the `Application` at any time while the server is running. The `router` property can be set to any class that conforms to the `RouterDriver` protocol. Visit [Routing](Routing) to learn more.
+The `router` property may be set on the `Application` at any time while the server is running. The `router` property can be set to any class that conforms to the `RouterDriver` protocol. Visit [Drivers](Driver) to learn more.
 
 ```swift
 app.router = Foo.Router()
 ```
-
-Visit [Drivers](Driver) to learn more.
 
 ## Middleware
 
@@ -38,10 +36,9 @@ The `providers` array on the `Application` can be used to add functionality to y
 
 ## ServerDriver
 
-By default, Vapor uses the included `SocketServer` class to parse requests and write responses. However, any class that conforms to the `ServerDriver` protocol may be used as the server driver. Simply set the `server` property with the desired driver.
+By default, Vapor uses the included `SocketServer` class to parse requests and write responses. However, any class that conforms to the `ServerDriver` protocol may be used as the server driver. Simply set the `server` property with the desired driver. Visit [Drivers](Driver) to learn more.
 
 ```swift
 app.server = Bar.Server()
 ```
 
-Visit [Drivers](Driver) to learn more.

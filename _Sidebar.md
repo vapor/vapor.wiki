@@ -4,8 +4,7 @@
 
 Guide
 
-- [Getting Started](Setup)
-- [Server](Server)
+- [Application](Application)
 - [Routing](Routing)
 - [Views](View)
 - [Response](Response)
@@ -16,3 +15,5 @@ Guide
 - [Database](Database)
 - [Middleware](Middleware)
 - [Security](Security)
+- [Providers](Provider)
+- [Drivers](Driver)
