@@ -57,3 +57,39 @@ public extension Foo.FastServer: Vapor.ServerDriver {
 ```
 
 And now you can set the `server` property on your `Application` to be a `Foo.FastServer()`. 
+
+## Drivers
+
+### Server
+
+To be a `ServerDriver`, the class must be bootable to a given port, haltable, and must delegate its received events back to the `ServerDriverDelegate`.
+
+```swift
+public protocol ServerDriver {
+    func boot(port port: Int) throws
+    func halt()
+    
+    var delegate: ServerDriverDelegate? { get set }
+}
+```
+
+The `ServerDriverDelegate` will automatically be set to the single instance of `Server` you create in your application.
+
+```swift
+public protocol ServerDriverDelegate {
+    func serverDriverDidReceiveRequest(request: Request) -> Response
+}
+```
+
+### Router
+
+To be a `RouterDriver`, the class must be able to register handlers for a given route, and then return the appropriate handler for a given route. The router is responsible for parsing URL parameters and matching wildcards and hostnames
+
+```swift
+import Foundation
+
+public protocol RouterDriver {
+    func route(request: Request) -> Request.Handler?
+    func register(hostname hostname: String, method: Request.Method, path: String, handler: Request.Handler)
+}
+```

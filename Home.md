@@ -16,7 +16,7 @@ Check out the [Roadmap](Roadmap) to see where Vapor is headed.
 
 After [Getting Started](Setup) with Vapor, check out all of the great features it offers:
 
-- [Server](Server)
+- [Application](Application)
 - [Routing](Routing)
 - [Views](View)
 - [Response](Response)
