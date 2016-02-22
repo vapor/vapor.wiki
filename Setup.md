@@ -118,6 +118,15 @@ Now you can run the following command to boot your server in the background
 sudo start vapor-example
 ```
 
+The following script may be useful for updates.
+
+```shell
+git pull
+swift build --configuration release
+sudo stop vapor-example
+sudo start vapor-example
+```
+
 ### Ports
 
 Checkout `ufw` for help opening ports for your Vapor app to connect to.
@@ -125,3 +134,7 @@ Checkout `ufw` for help opening ports for your Vapor app to connect to.
 ```shell
 sudo apt-get install ufw
 ```
+
+# Heroku
+
+To deploy on Heroku, one can use [Kyle Fuller's Heroku buildpack](https://github.com/kylef/heroku-buildpack-swift) which works out of the box with the `vapor-example`.
