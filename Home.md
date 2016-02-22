@@ -12,10 +12,6 @@ A Laravel/Lumen Inspired Web Framework for Swift that works on iOS, OS X, and Ub
 
 Check out the [Roadmap](Roadmap) to see where Vapor is headed.
 
-## Contributing
-
-Want to make a pull request? You can learn how from this *free* series [How to Contribute to an Open Source Project on GitHub](https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github)
-
 ## Guide 
 
 After [Getting Started](Setup) with Vapor, check out all of the great features it offers:
@@ -31,6 +27,10 @@ After [Getting Started](Setup) with Vapor, check out all of the great features i
 - [Database](Database)
 - [Middleware](Middleware)
 - [Security](Security)
+
+## Contributing
+
+Want to make a pull request? You can learn how from this *free* series [How to Contribute to an Open Source Project on GitHub](https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github)
 
 ## Development
 

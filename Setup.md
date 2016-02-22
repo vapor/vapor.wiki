@@ -1,12 +1,23 @@
-# Setup
+# Getting Started
 
-Clone the [Example](https://github.com/qutheory/vapor-example) project to start making your application or check out the [live demo](http://vapor.qutheory.io) running on Ubuntu.
+To use Vapor, add the dependency to your `Package.swift` file and then `import Vapor`.
+
+```swift
+let package = Package(
+    name: "MyApp",
+    dependencies: [
+        .Package(url: "https://github.com/qutheory/vapor.git", majorVersion: 0),
+    ]
+)
+```
+
+Or, if you are starting a new project, fork and clone [Vapor Example](https://github.com/qutheory/vapor-example). Check out the [live demo](http://vapor.qutheory.io) of the example running on Ubuntu.
 
 You can also download the alpha [Vapor Installer](https://github.com/mpclarkson/vapor-installer), which allows you to create a new project at the command line e.g. `vapor new MyProject`
 
 # Installation
 
-This is a complete guide to getting Vapor to compile and run. It is specifically for Ubuntu 14.04 on DigitalOcean, though it should be helpful for any Linux server.
+If this is your first time working with Swift on Linux, you will need to install Swift 2.2 or later. This is a complete guide to getting Vapor to compile and run. It is specifically for Ubuntu 14.04 on DigitalOcean, though it should be helpful for any Linux server.
 
 ## Create Server
 
