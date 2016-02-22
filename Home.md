@@ -14,13 +14,12 @@ Check out the [Roadmap](Roadmap) to see where Vapor is headed.
 
 ## Contributing
 
-Pull Requests are encouraged and will be reviewed and merged as quickly as possible. Follow GitHub's [Swift Style Guide](https://github.com/github/swift-style-guide) when writing code for Vapor.
+Want to make a pull request? You can learn how from this *free* series [How to Contribute to an Open Source Project on GitHub](https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github)
 
 ## Guide 
 
 After [Getting Started](Setup) with Vapor, check out all of the great features it offers:
 
-- [Installation](Setup)
 - [Server](Server)
 - [Routing](Routing)
 - [Views](View)

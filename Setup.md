@@ -1,3 +1,9 @@
+# Setup
+
+Clone the [Example](https://github.com/qutheory/vapor-example) project to start making your application or check out the [live demo](http://vapor.qutheory.io) running on Ubuntu.
+
+You can also download the alpha [Vapor Installer](https://github.com/mpclarkson/vapor-installer), which allows you to create a new project at the command line e.g. `vapor new MyProject`
+
 # Installation
 
 This is a complete guide to getting Vapor to compile and run. It is specifically for Ubuntu 14.04 on DigitalOcean, though it should be helpful for any Linux server.
