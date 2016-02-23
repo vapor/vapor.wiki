@@ -17,3 +17,4 @@ Guide
 - [Security](Security)
 - [Providers](Provider)
 - [Drivers](Driver)
+- [Logs](Logs)
