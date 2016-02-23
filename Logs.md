@@ -1,6 +1,12 @@
-#Logging#
+# Logging
 
-Vapor includes a flexible Logger, which allows events to be logged simply by calling the following static methods:
+The `Log` class provides a simple interface for logging server events.
+
+```swift
+Log.info("Accessing user\(id)")
+```
+
+The logger provides six pre-defined logging levels.
 
 ```swift
 Log.verbose("This is a verbose level message")
@@ -12,32 +18,29 @@ Log.fatal("This is a fatal level message")
 Log.custom("This is an info level message", label: "MyCustomLabel")
 ```
 
-##Log Levels##
+## Log Levels
 
-Events can be logged at the following levels: `Verbose`, `Debug`, `Info`, `Warning`, `Error`, `Fatal` and `Custom`.
-
-By default, all levels are enabled to facilitate application development. However, logging can be limited (e.g. in production) simply by passing an array of `LogLevel` enum values to the `Log` class:
+By default, all levels are enabled to facilitate application development. However, logging can be limited (e.g. in production) simply by passing an array of `Log.Level` enum values to the `Log` class:
 
 ```swift
 Log.enabledLevels = [.Error, .Fatal]
 ``` 
 
-##Implementing Customer Loggers##
+## LogDriver
 
-The default logger is currently the `ConsoleLogger`, which logs all events to the console. The default logger can be overridden simply by assigning a new custom `Logger` to the `Log` class:
+The default logger is the `ConsoleLogger`, which prints all events to the console. The default logger can be overridden simply by assigning a new custom `LogDriver` to `driver` property on the `Log` class. Visit [Drivers](Driver) to learn more.
 
 ```swift
 Log.driver = MyCustomerLogger()
 ```
 
-Custom loggers, such as file or database loggers, must implement the following `Logger` protocol:
+Custom loggers, such as file or database loggers, can be implemented with the `LogDriver` protocol.
 
 ```swift
-public protocol Logger {
+public protocol LogDriver {
     func log(level: LogLevel, message: String)
 }
 ```
-
 
 
 
