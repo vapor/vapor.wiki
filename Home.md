@@ -29,6 +29,7 @@ After [Getting Started](Setup) with Vapor, check out all of the great features i
 - [Security](Security)
 - [Providers](Provider)
 - [Drivers](Driver)
+- [Logs](Logs)
 
 ## Contributing
 
