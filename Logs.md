@@ -9,13 +9,13 @@ Log.info("Accessing user\(id)")
 The logger provides six pre-defined logging levels.
 
 ```swift
-Log.verbose("This is a verbose level message")
-Log.debug("This is a debug level message")
-Log.info("This is an info level message")
-Log.warning("This is an warning level message")
-Log.error("This is an error level message")
-Log.fatal("This is a fatal level message")
-Log.custom("This is an info level message", label: "MyCustomLabel")
+Log.verbose(info)
+Log.debug(info)
+Log.info(info)
+Log.warning(info)
+Log.error(info)
+Log.fatal(info)
+Log.custom(info, label: "MyCustomLabel")
 ```
 
 ## Log Levels
