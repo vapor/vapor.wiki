@@ -28,7 +28,7 @@ The default logger is currently the `ConsoleLogger`, which logs all events to th
 
 ```swift
 Log.driver = MyCustomerLogger()
-``
+```
 
 Custom loggers, such as file or database loggers, must implement the following `Logger` protocol:
 
