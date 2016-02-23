@@ -2,10 +2,13 @@
 
 The root structure of a Vapor project should have the following files and folders.
 
+- App
+	- Controllers
+	- Middleware
+	- main.swift
 - Packages
 - Public
 - Resources
-- Sources
 - Package.swift
 
 ## Public
