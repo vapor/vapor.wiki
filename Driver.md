@@ -1,8 +1,8 @@
 # Drivers
 
-Drivers are what makes Vapor such a modular and portable framework. Drivers embrace protocol-oriented programming, what Apple is positioning as the successor to object-oriented programming. Learn more about protocol-oriented programming by watching Apple's WWDC Keynote [Protocol-Oriented Programming in Swift](https://developer.apple.com/videos/play/wwdc2015-408/).
+Drivers are what make Vapor modular and portable. Using drivers allows Vapor to embrace protocol-oriented programming (Learn more about by watching Apple's WWDC Keynote [Protocol-Oriented Programming in Swift](https://developer.apple.com/videos/play/wwdc2015-408/)).
 
-Everything in Vapor is protocol based. From the Server, to the Router, to the View renderers. What does this mean? It means that every piece of Vapor can be easily swapped out for another piece that can fulfill the same function, but in a different way. This means that if you are using Vapor, you are not tied to a any single implementation. 
+All core components in Vapor have been built to work as drivers (Server, Router, View renderers, etc). This means that every piece of Vapor can be easily swapped out or extended. This means that if you are using Vapor, you are not tied to a any single implementation. 
 
 To best understand Drivers, let's see one in action.
 
