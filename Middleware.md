@@ -1,6 +1,6 @@
 # Middleware
 
-Create a class conforming to `Middleware` to hook into server requests and responses. Append your classes to the `server.middleware` array in the order you want them to run..
+Create a class conforming to `Middleware` to hook into server requests and responses. Append your classes to the `server.middleware` array in the order you want them to run.
 
 ```swift
 class MyMiddleware: Middleware {
@@ -17,5 +17,5 @@ class MyMiddleware: Middleware {
     }
 }
 
-server.middleware.append(MyMiddleware
+server.middleware.append(MyMiddleware)
 ```
