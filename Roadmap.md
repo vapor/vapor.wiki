@@ -8,7 +8,6 @@ These are the features to work on if you want to contribute to Vapor.
 
 - SSL (using OpenSSL)
 - File Uploads
-- Cryptography (possibly [CryptoSwift](https://github.com/krzyzanowskim/CryptoSwift))
 - Pass [Web Frameworks Benchmark](https://www.techempower.com/benchmarks/#section=code&hw=peak&test=fortune)
 
 ## Future
