@@ -13,6 +13,7 @@ These are the features to work on if you want to contribute to Vapor.
 - File Uploads
 - Pass [Web Frameworks Benchmark](https://www.techempower.com/benchmarks/#section=code&hw=peak&test=fortune)
 - Fluent
+- Type-safe Routing
 
 ## Future
 
