@@ -1,6 +1,6 @@
 # Routing
 
-Routing in Vapor is simple and very similar to Laravel.
+Routing in Vapor is simple and expressive.
 
 `main.swift`
 ```swift
@@ -13,7 +13,7 @@ app.get("welcome") { request in
 //...start server
 ```
 
-Here we will respond to all requests to `http://example.com/welcome` with the string `"Hello"`. 
+Here we will respond to all GET requests to `http://example.com/welcome` with the string `"Hello"`. 
 
 ## JSON
 
@@ -21,26 +21,103 @@ Responding with JSON is easy.
 
 ```swift
 app.get("version") { request in
-	return ["version": "1.0"]
+	return Json(["version": "1.0"])
 }
 ```
 
 This responds to all requests to `http://example.com/version` with the JSON dictionary `{"version": "1.0"}` and `Content-Type: application/json`.
 
-### Complex Responses
+## Route Parameters
 
-Vapor will do its best to infer a Json response from the returned type, but for some more complex examples, particularly on Linux, there are known inference issues.  To circumvent this, you can use the included `Json` type and wrap your response, for example:
+Vapor offers an intuitive and type-safe method for specifying route parameters inspired by [Frank](https://github.com/nestproject/Frank).
 
 ```swift
-app.get("solar-system") { request in
-	let json = [
-			"planets" : [
-				"mars",
-				"venus",
-				"jupiter",
-				"earth"
-			]
-	]
-	return Json(json)
+app.get("hello", String) { request, name in 
+	return "Hello \(name)"
+}
+```
+
+Here we will respond to all GET requests to `http://example.com/hello/<name>` with the string `"Hello <name>"`. `String` is the most generic Type that can be specified, and will catch all matching requests.
+
+### Int parameters
+
+Sometimes the route handler should only run if certain criteria is met. For instance, verifying that the identifier passed for a certain user is an integer. This can be done easily with Vapor's type-safe routing.
+
+```swift
+app.get("users", Int) { request, userId in
+	guard let User.find(userId) else {
+		return "User not found"
+	}
+
+	return "Hello \(user.name)"
+}
+```
+
+### String Initializable
+
+Since Vapor's type-safe routing is protocol-oriented, you can extend this type inference to your own data structures. Any object that conforms to `Vapor.StringInitializable` can be passed as a route parameter.
+
+Take the following example of allowing `User` to conform to `StringInitializable`.
+
+```swift
+extension User: StringInitializable {
+	init?(from string: String) throws {
+		guard let int = Int(string) else {
+			throw Abort.InvalidRequest
+		}
+
+		guard let user = User.find(int) else {
+			self = nil
+			return
+		}
+
+		self = user
+	}
+}
+```
+
+Now requesting a `User` is expressive and concise.
+
+```swift
+app.get("users", User) { request, user in
+	return "Hello \(user.name)"
+}
+```
+
+## Groups
+
+Prefix a group of routes with a common string using `group`.
+
+```swift
+app.group("v1") {
+	app.get("users") { request in
+		return User.all
+	}
+}
+```
+
+This route will run when `http://example.com/v1/users` is requested.
+
+## Host
+
+By default all routes respond to any host. You can limit this behavior, or specify different hosts for different routes by using `host`
+
+```swift
+app.host("qutheory.io") {
+	app.get("/") { request in
+		return "Welcome!"
+	}
+}
+```
+
+This route will only run when `http://qutheory.io/` is visited. 
+
+## Custom Routing
+
+Vapor still supports traditional routing for custom use-cases or long URLs. 
+
+```
+app.get("users/:user_id") { request in
+	request.parameters["user_id"] // Optional<String>
 }
 ```
