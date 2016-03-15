@@ -45,8 +45,8 @@ Sometimes the route handler should only run if certain criteria is met. For inst
 
 ```swift
 app.get("users", Int) { request, userId in
-	guard let User.find(userId) else {
-		return "User not found"
+	guard let user = User.find(userId) else {
+		throw UserError.NotFound
 	}
 
 	return "Hello \(user.name)"
