@@ -65,7 +65,7 @@ Take the following example of allowing `User` to conform to `StringInitializable
 extension User: StringInitializable {
 	init?(from string: String) throws {
 		guard let int = Int(string) else {
-			throw Abort.InvalidRequest
+			self = nil //Vapor will throw an Abort.InvalidRequest
 		}
 
 		guard let user = User.find(int) else {
