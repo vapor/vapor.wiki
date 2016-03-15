@@ -131,6 +131,15 @@ app.get("v1/users", User, "resources/written/posts", Post) { request, user, post
 }
 ```
 
+Additionally, due to a [bug](https://bugs.swift.org/browse/SR-899) in the compiler, `.self` is sometimes required after type names. To circumvent this, you can trick the compiler by using:
+
+```swift
+let Int = Swift.Int.self
+let String = Swift.String.self
+```
+
+Support the Swift evolution [pull request](https://github.com/apple/swift-evolution/pull/197) to fix this behavior.
+
 ## Custom Routing
 
 Vapor still supports traditional routing for custom use-cases or long URLs. 
