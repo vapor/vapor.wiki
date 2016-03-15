@@ -112,6 +112,20 @@ app.host("qutheory.io") {
 
 This route will only run when `http://qutheory.io/` is visited. 
 
+## Caveats
+
+Type-safe routing only supports up to five parameters.
+
+```swift
+app.get("users", User, "posts", Post, "comments") { request, user, post in }
+```
+
+Exceeding five parameters is unlikely if you use `app.group` and `app.host`. You can also include slashes in fixed route sections. 
+
+```swift
+app.get("v1/users", User, "resources/written/posts", Post) { request, user, post in }
+```
+
 ## Custom Routing
 
 Vapor still supports traditional routing for custom use-cases or long URLs. 
