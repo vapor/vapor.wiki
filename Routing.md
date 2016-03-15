@@ -53,9 +53,11 @@ app.get("users", Int) { request, userId in
 }
 ```
 
+Simply pass `Int` instead of `String`, and Vapor will only run your request handler if the request matches.
+
 ### String Initializable
 
-Since Vapor's type-safe routing is protocol-oriented, you can extend this type inference to your own data structures. Any object that conforms to `Vapor.StringInitializable` can be passed as a route parameter.
+Since Vapor's type-safe routing is protocol-oriented, you can extend this type inference to your own data structures. Any type that conforms to `Vapor.StringInitializable` can be passed as a route parameter.
 
 Take the following example of allowing `User` to conform to `StringInitializable`.
 
@@ -67,8 +69,7 @@ extension User: StringInitializable {
 		}
 
 		guard let user = User.find(int) else {
-			self = nil
-			return
+			throw UserError.NotFound
 		}
 
 		self = user
@@ -86,7 +87,7 @@ app.get("users", User) { request, user in
 
 ## Groups
 
-Prefix a group of routes with a common string using `group`.
+Prefix a group of routes with a common string using `group(_: String)`.
 
 ```swift
 app.group("v1") {
@@ -100,7 +101,7 @@ This route will run when `http://example.com/v1/users` is requested.
 
 ## Host
 
-By default all routes respond to any host. You can limit this behavior, or specify different hosts for different routes by using `host`
+By default all routes respond to any host. You can limit this behavior, or specify different hosts for different routes by using `host(_: String)`
 
 ```swift
 app.host("qutheory.io") {
