@@ -115,7 +115,7 @@ This route will only run when `http://qutheory.io/` is visited.
 
 ## Caveats
 
-Type-safe routing only supports up to five parameters.
+Type-safe routing supports up to five parameters.
 
 ```swift
 app.get("users", User, "posts", Post, "comments") { request, user, post in 
