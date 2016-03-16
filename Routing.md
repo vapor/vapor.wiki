@@ -39,7 +39,7 @@ app.get("hello", String) { request, name in
 
 Here we will respond to all GET requests to `http://example.com/hello/<name>` with the string `"Hello <name>"`. `String` is the most generic Type that can be specified, and will catch all matching requests.
 
-### Int parameters
+### Int Parameters
 
 Sometimes the route handler should only run if certain criteria is met. For instance, verifying that the identifier passed for a certain user is an integer. This can be done easily with Vapor's type-safe routing.
 
