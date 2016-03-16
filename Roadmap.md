@@ -15,6 +15,7 @@ These are the features to work on if you want to contribute to Vapor.
 - [ ] Fluent
 - [x] Type-safe Routing
 - [ ] cURL / client mode
+- [ ] Foundation free
 
 ## Future
 
