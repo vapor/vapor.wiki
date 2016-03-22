@@ -39,7 +39,7 @@ app.get("hello", String) { request, name in
 
 Here we will respond to all GET requests to `http://example.com/hello/<name>` with the string `"Hello <name>"`. `String` is the most generic Type that can be specified, and will catch all matching requests.
 
-### Int parameters
+### Int Parameters
 
 Sometimes the route handler should only run if certain criteria is met. For instance, verifying that the identifier passed for a certain user is an integer. This can be done easily with Vapor's type-safe routing.
 
@@ -65,7 +65,7 @@ Take the following example of allowing `User` to conform to `StringInitializable
 extension User: StringInitializable {
 	init?(from string: String) throws {
 		guard let int = Int(string) else {
-			self = nil //Vapor will throw an Abort.InvalidRequest
+			return nil //Vapor will throw an Abort.InvalidRequest
 		}
 
 		guard let user = User.find(int) else {
@@ -117,7 +117,7 @@ This route will only run when `http://qutheory.io/` is visited.
 
 ## Caveats
 
-Type-safe routing only supports up to five parameters.
+Type-safe routing supports up to five parameters.
 
 ```swift
 app.get("users", User, "posts", Post, "comments") { request, user, post in 

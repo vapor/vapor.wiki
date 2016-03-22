@@ -6,15 +6,16 @@ Please contribute any ideas you have about features that should be included in t
 
 These are the features to work on if you want to contribute to Vapor.
 
-- SSL (using OpenSSL)
-- Validation
-- Cache
-- Events
-- File Uploads
-- Pass [Web Frameworks Benchmark](https://www.techempower.com/benchmarks/#section=code&hw=peak&test=fortune)
-- Fluent
-- Type-safe Routing
-- cURL / client mode
+- [ ] SSL (using OpenSSL)
+- [ ] Validation
+- [ ] Cache
+- [ ] Events
+- [ ] File Uploads
+- [ ] Pass [Web Frameworks Benchmark](https://www.techempower.com/benchmarks/#section=code&hw=peak&test=fortune)
+- [ ] Fluent
+- [x] Type-safe Routing
+- [ ] cURL / client mode
+- [ ] Foundation free
 
 ## Future
 
