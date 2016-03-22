@@ -85,6 +85,8 @@ app.get("users", User) { request, user in
 }
 ```
 
+Note: Returning `nil` during `init?(from string: String)` will cause Vapor to throw an Invalid Request error. This can be used as convenient a shortcut for default behavior. 
+
 ## Groups
 
 Prefix a group of routes with a common string using `group(_: String)`.
