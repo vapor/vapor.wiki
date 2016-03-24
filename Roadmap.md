@@ -10,12 +10,14 @@ These are the features to work on if you want to contribute to Vapor.
 - [ ] Validation
 - [ ] Cache
 - [ ] Events
-- [ ] File Uploads
+- [ ] File uploads
 - [ ] Pass [Web Frameworks Benchmark](https://www.techempower.com/benchmarks/#section=code&hw=peak&test=fortune)
 - [ ] Fluent
-- [x] Type-safe Routing
-- [ ] cURL / client mode
+- [x] Type-safe routing
+- [ ] NSURLSession wrapper
 - [ ] Foundation free
+- [ ] Type-safe controllers
+- [ ] CRON jobs
 
 ## Future
 
