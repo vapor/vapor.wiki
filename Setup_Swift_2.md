@@ -25,13 +25,13 @@ cd vapor
 sudo make install
 ```
 
+#### Build Manually
+
 If you see an error like the following, then you're trying to run Vapor on an unsupported architecture and you will need to build it manually.
 
 ```shell
 make: *** No rule to make target `Release/0.3.3_Linux_x86_64/libVapor.so', needed by `install'.  Stop.
 ```
-
-#### Build Manually
 
 Run the following command to compile Vapor from the source code. 
 
