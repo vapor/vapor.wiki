@@ -77,4 +77,4 @@ Whether you install with Homebrew or manually, the installation process will add
 
 This will allow you to link Vapor into your applications using `-lVapor`
 
-[Advanced Setup](Setup_Advanced)
+[Advanced Setup &rarr;](Setup_Advanced)
