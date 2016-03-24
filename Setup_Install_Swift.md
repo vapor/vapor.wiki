@@ -39,6 +39,7 @@ Add the `swift` executable to your `PATH`
 ```shell
 vim ~/.bash_profile
 export PATH=/Users/<USERNAME>/swift/usr/bin/:"{$PATH}"
+source ~/.bash_profile
 ```
 
 ### Ubuntu
@@ -46,6 +47,7 @@ export PATH=/Users/<USERNAME>/swift/usr/bin/:"{$PATH}"
 ```shell
 vim ~/.bashrc
 export PATH=/home/<USERNAME>/swift/usr/bin/:"{$PATH}"
+bash_profile
 ```
 
 ## Dependencies
