@@ -82,4 +82,5 @@ Target: x86_64-unknown-linux-gnu
 ```
 
 [Vapor with Swift 2.2 &rarr;](Setup_Swift_2)
+
 [Vapor with Swift 3.0 &rarr;](Setup_Swift_3)
