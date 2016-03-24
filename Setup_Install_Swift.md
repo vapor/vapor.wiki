@@ -10,7 +10,7 @@ If you are simply trying Vapor out, you should use Swift 3.0 since it includes t
 
 ### Mac
 
-Swift 2.2 is installed with the latest version of Xcode (7.3). But, if you want to install 3.0, or install any version on Linux, you will need to download it from Swift.org.
+Swift 2.2 is installed with the latest version of Xcode (7.3). But, if you want to install 3.0 or on any version of Linux, you will need to download it from Swift.org.
 
 ### Download
 
