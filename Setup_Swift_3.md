@@ -77,4 +77,4 @@ You are ready to compile and run.
 swift build
 ```
 
-[Advanced Setup](Setup_Advanced)
+[Advanced Setup &rarr;](Setup_Advanced)
