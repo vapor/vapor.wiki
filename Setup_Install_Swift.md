@@ -4,7 +4,7 @@ Swift 2.2 or later will need to be installed on the server to compile and run Va
 
 ## Swift 2.2 or 3?
 
-If you are simply trying Vapor out, you should use Swift 3.0 since it includes the Swift Package Manager and will be easy to use. But, if you want to use Vapor in a more stable environment, opt for Swift 2.2 which is officially supported by Apple.
+If you are simply trying Vapor out, you should use Swift 3.0 since it includes the Swift Package Manager and will be the easiest to use. But, if you want to use Vapor in a more stable environment, opt for Swift 2.2 which is officially supported by Apple.
 
 ## Install
 
@@ -81,6 +81,5 @@ Swift version 3.0-dev (LLVM a7663bb722, Clang 4ca3c7fa28, Swift 1c2f40e246)
 Target: x86_64-unknown-linux-gnu
 ```
 
-[Vapor with Swift 2.2](Setup_Swift_2)
-[Vapor with Swift 3.0](Setup_Swift_3)
-
+[Vapor with Swift 2.2 &rarr;](Setup_Swift_2)
+[Vapor with Swift 3.0 &rarr;](Setup_Swift_3)
