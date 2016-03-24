@@ -1,10 +1,10 @@
 # Setup a Server
 
-If this is your first time working with Swift on Linux, you will need to install Swift 2.2 or later. This is a complete guide to getting Vapor to compile and run. It is specifically for Ubuntu 14.04 on DigitalOcean, though it should be helpful for any Linux server.
+If this is your first time working with Swift on Linux, you will need an Ubuntu server.
 
 ## Create Server
 
-Create your Linux server. This guide was created using a Micro Ubuntu 14.04 LTS Droplet on DigitalOcean in the NYC 3 region.
+Create a clean Ubuntu Linux server using a service like [DigitalOcean](https://www.digitalocean.com). This guide was created using a Micro Ubuntu 14.04 LTS Droplet on DigitalOcean in the NYC 3 region.
 
 ### Setup SSH
 
