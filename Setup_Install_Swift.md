@@ -14,7 +14,7 @@ Swift 2.2 is installed with the latest version of Xcode (7.3). But, if you want 
 
 ### Download
 
-Head over to the [Swift Download](https://swift.org/download/) page and download the Latest Development Snapshot for your Ubuntu or OS X version. Copy the link and download the `.tar.gz` to your server with the following command.
+Head over to the [Swift Download](https://swift.org/download/) page and download the Latest Development (3.0) or Release (2.2) Snapshot for your Ubuntu or OS X version. Copy the link and download the `.tar.gz` to your server with the following command.
 
 ```shell
 cd ~ # home directory
