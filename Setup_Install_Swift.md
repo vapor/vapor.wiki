@@ -18,7 +18,7 @@ Head over to the [Swift Download](https://swift.org/download/) page and download
 
 ```shell
 cd ~ # home directory
-wget https://swift.org/builds/development/ubuntu1404/swift-<VERSION>/swift-<VERSION>-ubuntu-1404.tar.gz
+wget https://swift.org/builds/<VERSION>/swift-<VERSION>/swift-<VERSION>.tar.gz
 ```
 
 ## Prepare
@@ -27,7 +27,7 @@ Unzip the downloaded file by running the following command.
 
 ```shell
 tar zxvf swift-<VERSION>.tar.gz
-mv swift-<VERSION>-ubuntu-1404.tar.gz swift
+mv swift-<VERSION>.tar.gz swift
 ```
 
 ## Path
