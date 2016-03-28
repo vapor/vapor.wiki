@@ -22,6 +22,7 @@ If you're on Ubuntu, or want to install without Homebrew, simply paste the follo
 ```shell
 git clone https://github.com/qutheory/vapor
 cd vapor
+git checkout swift-2-2
 sudo make install
 ```
 
