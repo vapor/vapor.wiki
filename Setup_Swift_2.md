@@ -12,7 +12,7 @@ If you're on a Mac and you have [Homebrew](https://brew.sh/) installed, you can 
 
 ```shell
 brew tap qutheory/tap
-brew install vapor
+brew install vapor-swift-2
 ```
 
 ### Manual / Ubuntu
