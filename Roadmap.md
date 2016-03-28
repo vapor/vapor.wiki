@@ -16,7 +16,7 @@ These are the features to work on if you want to contribute to Vapor.
 - [x] Type-safe routing
 - [ ] NSURLSession wrapper
 - [x] Foundation free
-- [ ] Type-safe controllers
+- [x] Type-safe controllers
 - [ ] CRON jobs
 
 ## Future
