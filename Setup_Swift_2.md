@@ -12,7 +12,7 @@ If you're on a Mac and you have [Homebrew](https://brew.sh/) installed, you can 
 
 ```shell
 brew tap qutheory/tap
-brew install vapor
+brew install vapor-swift-2
 ```
 
 ### Manual / Ubuntu
@@ -22,16 +22,17 @@ If you're on Ubuntu, or want to install without Homebrew, simply paste the follo
 ```shell
 git clone https://github.com/qutheory/vapor
 cd vapor
+git checkout swift-2-2
 sudo make install
 ```
+
+#### Build Manually
 
 If you see an error like the following, then you're trying to run Vapor on an unsupported architecture and you will need to build it manually.
 
 ```shell
 make: *** No rule to make target `Release/0.3.3_Linux_x86_64/libVapor.so', needed by `install'.  Stop.
 ```
-
-#### Build
 
 Run the following command to compile Vapor from the source code. 
 
@@ -77,4 +78,4 @@ Whether you install with Homebrew or manually, the installation process will add
 
 This will allow you to link Vapor into your applications using `-lVapor`
 
-[Advanced Setup](Setup_Advanced)
+[Advanced Setup &rarr;](Setup_Advanced)
