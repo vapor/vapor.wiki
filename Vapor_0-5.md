@@ -1,4 +1,4 @@
-Update: April Fools :) This document is in fact a great example of a some horrible things about web development that Vapor is trying to make better.
+Update: April Fools :) This document is in fact a great example of some of the horrible things about web development that Vapor is trying to make better.
 
 # Vapor 0.5 Release Notes
 
