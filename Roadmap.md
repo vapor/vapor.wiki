@@ -27,7 +27,6 @@ These are the features to work on if you want to contribute to Vapor.
 - [ ] Make a nice 404 page for all Vapor projects
 - [ ] Move the Request Date functionality into a fully Date class (to make up for lack of NSDate)
 - [ ] Make a Code of Conduct
-- [ ] S4 Router
 - [ ] Better Nginx integration + documentation
 - [ ] Add Zewo's MediaType to handle file types
 - [ ] Add CircleCI Support
