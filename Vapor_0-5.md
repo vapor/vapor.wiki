@@ -1,3 +1,5 @@
+Update: April Fools :) This document is in fact a great example of a some horrible things about web development that Vapor is trying to make better.
+
 # Vapor 0.5 Release Notes
 
 ## Revolutionary New Syntax
