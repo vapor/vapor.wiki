@@ -26,7 +26,7 @@ wget https://swift.org/builds/<VERSION>/swift-<VERSION>/swift-<VERSION>.tar.gz
 Unzip the downloaded file by running the following command.
 
 ```shell
-tar zxvf swift-<VERSION>.tar.gz
+tar -zxvf swift-<VERSION>.tar.gz
 mv swift-<VERSION>.tar.gz swift
 ```
 
