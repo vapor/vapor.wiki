@@ -32,6 +32,8 @@ These are the features to work on if you want to contribute to Vapor.
 - [ ] Add Zewo's MediaType to handle file types
 - [ ] Add CircleCI Support
 - [ ] Update Docs for Vapor 0.5
+- [ ] 100% Test coverage
+- [ ] 100% Documentation coverage
 
 ## Future
 
