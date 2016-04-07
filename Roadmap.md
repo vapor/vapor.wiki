@@ -30,6 +30,7 @@ These are the features to work on if you want to contribute to Vapor.
 - [ ] S4 Router
 - [ ] Better Nginx integration + documentation
 - [ ] Add Zewo's MediaType to handle file types
+- [ ] Add CircleCI Support
 
 ## Future
 
