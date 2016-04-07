@@ -47,7 +47,7 @@ source ~/.bash_profile
 ```shell
 vim ~/.bashrc
 export PATH=/home/<USERNAME>/swift/usr/bin/:"{$PATH}"
-bash_profile
+source ~/.bashrc
 ```
 
 ## Dependencies
