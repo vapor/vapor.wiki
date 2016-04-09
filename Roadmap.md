@@ -9,7 +9,7 @@ These are the features to work on if you want to contribute to Vapor.
 - [ ] SSL (using OpenSSL)
 - [ ] Validation
 - [ ] Cache
-- [ ] Events
+- [x] Events
 - [ ] File uploads
 - [ ] Pass [Web Frameworks Benchmark](https://www.techempower.com/benchmarks/#section=code&hw=peak&test=fortune)
 - [ ] Fluent
