@@ -68,8 +68,8 @@ Creating a new project clones the Vapor Example.
 ```shell
 vapor new my-project
 cd my-project
-vapor build
-vapor run
+vapor build --swift2.2
+vapor run --swift2.2
 ```
 
 ## More Information
