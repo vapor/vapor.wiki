@@ -19,11 +19,11 @@ These are the features to work on if you want to contribute to Vapor.
 - [x] Type-safe controllers
 - [ ] CRON jobs
 - [ ] Add QA style questions to Stack Overflow under the Vapor tag
-- [ ] Benchmark Vapor vs other frameworks
+- [x] Benchmark Vapor vs other frameworks
 - [ ] Look into combining Vapor with JS front-end frameworks
 - [ ] Fluent Mongo
 - [ ] Get the Kitura Server example working again
-- [ ] Add performance regression testing
+- [x] Add performance regression testing
 - [ ] Make a nice 404 page for all Vapor projects
 - [ ] Move the Request Date functionality into a fully Date class (to make up for lack of NSDate)
 - [ ] Make a Code of Conduct
